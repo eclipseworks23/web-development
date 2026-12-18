@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #14213d;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+    }
+
+    .clock-card {
+      padding: 40px 48px;
+      text-align: center;
+      background: #1f2f54;
+      border-radius: 16px;
+    }
+
+    h1 {
+      margin-bottom: 16px;
+      font-size: 20px;
+      font-weight: normal;
+    }
+
+    #clock {
+      font-family: "Courier New", monospace;
+      font-size: clamp(40px, 12vw, 80px);
+      font-weight: bold;
+      color: #fca311;
+    }
+
+    #date {
+      margin-top: 16px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <main class="clock-card">
+    <h1>Digital Clock</h1>
+    <div id="clock">00:00:00</div>
+    <div id="date"></div>
+  </main>
+
+  <script>
+    // Select the elements that will be updated
+    const clockElement = document.getElementById("clock");
+    const dateElement = document.getElementById("date");
+
+    // Add a leading zero so 9 is shown as 09
+    function addZero(number) {
+      return String(number).padStart(2, "0");
+    }
+
+    function updateClock() {
+      const now = new Date();
+
+      const hours = addZero(now.getHours());
+      const minutes = addZero(now.getMinutes());
+      const seconds = addZero(now.getSeconds());
+
+      clockElement.textContent = `${hours}:${minutes}:${seconds}`;
+      dateElement.textContent = now.toDateString();
+    }
+
+    updateClock();                  // Show the time immediately
+    setInterval(updateClock, 1000); // Update every second
+  </script>
+</body>
+</html>
