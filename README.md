@@ -4,11 +4,13 @@ This repository contains my assignments for the **Full Stack Web Development** i
 
 ## Assignments
 
-| No. | Assignment | Milestone | Technologies |
+| Milestone | Work | Live | Technologies |
 | --- | --- | --- | --- |
-| 1 | [Digital Clock](digital-clock/) ([live](https://eclipseworks23.github.io/web-development/digital-clock/)) | Milestone 2: Dynamic Webpages with JS | HTML, CSS, JavaScript |
-| 2 | [Portfolio Website](portfolio-website/) ([live](https://eclipseworks23.github.io/web-development/portfolio-website/)) | Milestone 3: Masterclass 3 project | HTML, CSS, JavaScript |
+| 2 | [Assignment 1: Digital Clock](digital-clock/) | [Open](https://eclipseworks23.github.io/web-development/digital-clock/) | HTML, CSS, JavaScript |
+| 3 | [Masterclass 3 project: Portfolio Website](portfolio-website/) | [Open](https://eclipseworks23.github.io/web-development/portfolio-website/) | HTML, CSS, JavaScript |
+| 4 | [Assignment 2: Student App](student-app/) | [Open](https://eclipseworks23.github.io/web-development/student-app/) | React, JavaScript, HTML, CSS |
 
 ## How to run
 
-Download an assignment's folder and open `index.html` in a web browser.
+- **Digital Clock and Portfolio Website:** download the folder and open `index.html` in a web browser.
+- **Student App:** follow the steps in its [README](student-app/README.md).
