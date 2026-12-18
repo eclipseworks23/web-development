@@ -1,0 +1,13 @@
+[
+  {
+    "title": "Face Recognition Attendance System",
+    "meta": "Final-year team project, in progress",
+    "description": "A system that marks class attendance by recognising students' faces. We are upgrading it to recognise many students from one class photo."
+  },
+  {
+    "title": "Digital Clock",
+    "meta": "Lenovo LEAP, Milestone 2",
+    "description": "A clock that shows the current time and date, and updates every second using the Date object and setInterval().",
+    "link": "https://github.com/eclipseworks23/web-development/tree/main/digital-clock"
+  }
+]

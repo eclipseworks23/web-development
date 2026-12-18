@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Yashraj Kumbhar, final-year IT engineering student">
+  <title>Yashraj Kumbhar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="#home">Yashraj Kumbhar</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button id="theme-toggle" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Hi, I'm Yashraj. I'm learning to build full stack web apps.</h1>
+        <p>Final-year IT engineering student from Mumbai, currently doing the Full Stack Web Development internship under the Lenovo LEAP NextGen Scholar program.</p>
+        <a class="button" href="#projects">See my projects</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container split">
+        <h2>About</h2>
+        <p>I started with HTML, CSS and JavaScript, and I'm now working with Node.js, Express.js and MongoDB. I like learning by building, so this site is also my practice project: the pages are plain HTML, CSS and JavaScript, and the contact form is handled by a small Express server.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container split">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, DOM manipulation, event handling, responsive design</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, Express.js</dd></div>
+          <div><dt>Database</dt><dd>MongoDB</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container split">
+        <h2>Projects</h2>
+        <div id="project-list"><p>Loading projects...</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container split">
+        <h2>Contact</h2>
+        <div>
+          <form id="contact-form" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" maxlength="100" autocomplete="name">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" maxlength="200" autocomplete="email">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" maxlength="1000"></textarea>
+            <button class="button" type="submit">Send message</button>
+            <p id="form-status" role="status"></p>
+          </form>
+          <p class="links">
+            <a href="mailto:eclipseworks23@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/yashrajkumbhar0910/">LinkedIn</a>
+            <a href="https://github.com/eclipseworks23">GitHub</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">Yashraj Kumbhar, 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
